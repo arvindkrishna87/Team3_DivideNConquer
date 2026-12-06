@@ -1,0 +1,22 @@
+{
+  "outer_fold": "D",
+  "hparams": {
+    "learning_rate": 0.0004871,
+    "weight_decay": 0.0,
+    "classifier_dropout": 0.0735,
+    "projector_dropout": 0.1951,
+    "entropy_lambda": 0.0
+  },
+  "epochs": 5,
+  "train_epoch_losses": [
+    0.6809007608797402,
+    0.3458518092695158,
+    0.17459025259595365,
+    0.045276441902478835,
+    0.004998116969272814
+  ],
+  "max_identity_gap": 8.575079846195877e-07,
+  "accuracy": 0.9473684210526315,
+  "n_test_cases": 19,
+  "n_patch_rows": 14769
+}

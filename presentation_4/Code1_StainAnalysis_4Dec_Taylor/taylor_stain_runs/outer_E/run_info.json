@@ -1,0 +1,25 @@
+{
+  "outer_fold": "E",
+  "hparams": {
+    "learning_rate": 0.0001303,
+    "weight_decay": 0.007089,
+    "classifier_dropout": 0.4524,
+    "projector_dropout": 0.1215,
+    "entropy_lambda": 0.0436
+  },
+  "epochs": 8,
+  "train_epoch_losses": [
+    0.5880022941133644,
+    0.4445472264403029,
+    0.34269195795059204,
+    0.20367201787855807,
+    0.04870371216365808,
+    -0.016109379715745963,
+    -0.02724191584164583,
+    -0.03126858259680905
+  ],
+  "max_identity_gap": 1.0772491805255413e-06,
+  "accuracy": 1.0,
+  "n_test_cases": 20,
+  "n_patch_rows": 15673
+}
