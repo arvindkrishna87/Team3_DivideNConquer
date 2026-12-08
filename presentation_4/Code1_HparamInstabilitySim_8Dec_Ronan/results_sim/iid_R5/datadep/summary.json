@@ -1,0 +1,38 @@
+{
+  "scenario": "datadep",
+  "settings": {
+    "scenario": "datadep",
+    "repeats": 100,
+    "n_trials": 40,
+    "n_sobol": 16,
+    "replicates": 5,
+    "sigma": 0.02,
+    "noise_length": 0.0,
+    "tau": 0.1,
+    "min_set": 10,
+    "posterior_samples": 200,
+    "outdir": "results_sim/iid_R5/datadep"
+  },
+  "summary": {
+    "n_folds": 500,
+    "n_repeats": 100,
+    "shape_share": {
+      "sharp": 0.998,
+      "flat": 0.002,
+      "ridge": 0.0
+    },
+    "flag_datadep_rate": 0.756,
+    "median_p": 0.0070786298921169015,
+    "mean_F": 4.295997871485457,
+    "correct_rate": 0.754,
+    "mean_regret": 0.06875962892078477,
+    "median_regret": 0.05369133096587625,
+    "mean_spread": 0.05530684884113162,
+    "mean_posterior_overlap": 0.5195149999999998,
+    "mean_axes": [
+      0.1195924907120909,
+      0.10638675291046755
+    ],
+    "mean_sigma_hat": 0.019910737313333975
+  }
+}

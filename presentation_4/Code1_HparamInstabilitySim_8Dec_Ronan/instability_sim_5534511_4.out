@@ -1,0 +1,17 @@
+Task 4: scenario=ridge config=iid_R5 (noise length 0, 5 replicates) | start Tue Dec  8 05:20:49 CST 2026
+optuna 4.7.0 | sklearn 1.8.0
+[ridge] repeat 1/100  2s
+[ridge] repeat 10/100  24s
+[ridge] repeat 20/100  48s
+[ridge] repeat 30/100  72s
+[ridge] repeat 40/100  99s
+[ridge] repeat 50/100  134s
+[ridge] repeat 60/100  170s
+[ridge] repeat 70/100  207s
+[ridge] repeat 80/100  242s
+[ridge] repeat 90/100  278s
+[ridge] repeat 100/100  314s
+scenario    sharp   flat  ridge  flag DD  median p  correct  spread  regret  post. overlap
+------------------------------------------------------------------------------------------
+ridge        0.02   0.00   0.98     0.07     0.507     0.92   0.297   0.003           0.45
+End: Tue Dec  8 05:26:29 CST 2026

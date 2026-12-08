@@ -1,0 +1,17 @@
+Task 2: scenario=datadep config=iid (noise length 0, 3 replicates) | start Tue Dec  8 05:20:50 CST 2026
+optuna 4.7.0 | sklearn 1.8.0
+[datadep] repeat 1/100  4s
+[datadep] repeat 10/100  37s
+[datadep] repeat 20/100  72s
+[datadep] repeat 30/100  109s
+[datadep] repeat 40/100  145s
+[datadep] repeat 50/100  180s
+[datadep] repeat 60/100  217s
+[datadep] repeat 70/100  254s
+[datadep] repeat 80/100  290s
+[datadep] repeat 90/100  326s
+[datadep] repeat 100/100  363s
+scenario    sharp   flat  ridge  flag DD  median p  correct  spread  regret  post. overlap
+------------------------------------------------------------------------------------------
+datadep      1.00   0.00   0.00     0.56     0.036     0.56   0.055   0.069           0.53
+End: Tue Dec  8 05:27:18 CST 2026

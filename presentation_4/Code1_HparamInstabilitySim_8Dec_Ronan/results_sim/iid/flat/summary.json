@@ -1,0 +1,38 @@
+{
+  "scenario": "flat",
+  "settings": {
+    "scenario": "flat",
+    "repeats": 100,
+    "n_trials": 40,
+    "n_sobol": 16,
+    "replicates": 3,
+    "sigma": 0.02,
+    "noise_length": 0.0,
+    "tau": 0.1,
+    "min_set": 10,
+    "posterior_samples": 200,
+    "outdir": "results_sim/iid/flat"
+  },
+  "summary": {
+    "n_folds": 500,
+    "n_repeats": 100,
+    "shape_share": {
+      "sharp": 0.004,
+      "flat": 0.994,
+      "ridge": 0.002
+    },
+    "flag_datadep_rate": 0.042,
+    "median_p": 0.5231073537104425,
+    "mean_F": 1.3164262572566172,
+    "correct_rate": 0.954,
+    "mean_regret": 0.003942088228267366,
+    "median_regret": 0.002965469777894719,
+    "mean_spread": 0.1048928263335648,
+    "mean_posterior_overlap": 0.48041500000000004,
+    "mean_axes": [
+      0.3639672910016066,
+      0.3009905658507833
+    ],
+    "mean_sigma_hat": 0.01964091407640337
+  }
+}

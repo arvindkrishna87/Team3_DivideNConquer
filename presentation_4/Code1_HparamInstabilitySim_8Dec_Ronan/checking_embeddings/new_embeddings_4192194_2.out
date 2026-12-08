@@ -1,0 +1,27 @@
+[INFO] patches_dir:      /projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/checking_new_patches/pres4_new_patches
+[INFO] embeddings_dir:   /projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/pres4_embeddings
+[INFO] encoder:          uni2
+[INFO] kimianet_ckpt:    KimiaNet.pth
+[INFO] shard:            3 of 4
+[INFO] device:           cpu
+[INFO] batch_size:       64
+[INFO] num_workers:      2
+[INFO] overwrite:        False
+[INFO] dtype:            fp16
+[INFO] min_patch_size:   32x32
+[INFO] log_every:        20
+[INFO] resizing:         disabled
+[INFO] forward pass:     batched
+[INFO] Found 265 PNG files.
+[PROGRESS] step=5 seen=265/265 saved=222 skipped_existing=0 skipped_bad=0 skipped_too_small=43 rate=1.08 patches/sec ETA=0s
+[DONE]
+[SUMMARY] total_png=265
+[SUMMARY] saved=222
+[SUMMARY] skipped_existing=0
+[SUMMARY] skipped_bad=0
+[SUMMARY] skipped_too_small=43
+[SUMMARY] embeddings_dir=/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/pres4_embeddings
+[SUMMARY] total_time=4m 5s
+Note: saved tensors are length 1536.
+Note: this version is typically slower than the resized batched version because
+      variable-size patches are forwarded one at a time instead of as a stacked batch.

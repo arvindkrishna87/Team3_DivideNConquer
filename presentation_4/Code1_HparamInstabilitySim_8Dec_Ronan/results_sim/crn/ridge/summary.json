@@ -1,0 +1,38 @@
+{
+  "scenario": "ridge",
+  "settings": {
+    "scenario": "ridge",
+    "repeats": 100,
+    "n_trials": 40,
+    "n_sobol": 16,
+    "replicates": 3,
+    "sigma": 0.02,
+    "noise_length": 0.1,
+    "tau": 0.1,
+    "min_set": 10,
+    "posterior_samples": 200,
+    "outdir": "results_sim/crn/ridge"
+  },
+  "summary": {
+    "n_folds": 500,
+    "n_repeats": 100,
+    "shape_share": {
+      "sharp": 0.056,
+      "flat": 0.0,
+      "ridge": 0.944
+    },
+    "flag_datadep_rate": 0.024,
+    "median_p": 0.8562233315332786,
+    "mean_F": 0.8367123498603674,
+    "correct_rate": 0.926,
+    "mean_regret": 0.0019915456055854294,
+    "median_regret": 0.0007911809000140102,
+    "mean_spread": 0.27088135415243475,
+    "mean_posterior_overlap": 0.32880500000000007,
+    "mean_axes": [
+      0.6146844679468608,
+      0.07058732756061561
+    ],
+    "mean_sigma_hat": 0.019361668144993467
+  }
+}

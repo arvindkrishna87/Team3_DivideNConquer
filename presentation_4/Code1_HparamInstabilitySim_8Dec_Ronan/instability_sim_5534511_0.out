@@ -1,0 +1,17 @@
+Task 0: scenario=flat config=iid (noise length 0, 3 replicates) | start Tue Dec  8 05:20:49 CST 2026
+optuna 4.7.0 | sklearn 1.8.0
+[flat] repeat 1/100  3s
+[flat] repeat 10/100  30s
+[flat] repeat 20/100  60s
+[flat] repeat 30/100  91s
+[flat] repeat 40/100  121s
+[flat] repeat 50/100  151s
+[flat] repeat 60/100  181s
+[flat] repeat 70/100  209s
+[flat] repeat 80/100  236s
+[flat] repeat 90/100  263s
+[flat] repeat 100/100  289s
+scenario    sharp   flat  ridge  flag DD  median p  correct  spread  regret  post. overlap
+------------------------------------------------------------------------------------------
+flat         0.00   0.99   0.00     0.04     0.523     0.95   0.105   0.004           0.48
+End: Tue Dec  8 05:26:05 CST 2026

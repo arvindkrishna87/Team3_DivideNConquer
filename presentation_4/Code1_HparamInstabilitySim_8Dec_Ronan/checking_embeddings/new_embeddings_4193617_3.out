@@ -1,0 +1,44 @@
+[INFO] patches_dir:      /projects/e32998/patch_images
+[INFO] embeddings_dir:   /projects/e32998/patch_embeddings
+[INFO] encoder:          uni2
+[INFO] kimianet_ckpt:    KimiaNet.pth
+[INFO] shard:            4 of 4
+[INFO] device:           cpu
+[INFO] batch_size:       64
+[INFO] num_workers:      2
+[INFO] overwrite:        False
+[INFO] dtype:            fp16
+[INFO] min_patch_size:   32x32
+[INFO] log_every:        20
+[INFO] resizing:         disabled
+[INFO] forward pass:     batched
+[INFO] Found 22516 PNG files.
+[PROGRESS] step=20 seen=1280/22516 saved=1223 skipped_existing=0 skipped_bad=0 skipped_too_small=57 rate=0.15 patches/sec ETA=38h 48m 47s
+[PROGRESS] step=40 seen=2560/22516 saved=2482 skipped_existing=0 skipped_bad=0 skipped_too_small=78 rate=0.12 patches/sec ETA=46h 39m 38s
+[PROGRESS] step=60 seen=3840/22516 saved=3749 skipped_existing=0 skipped_bad=0 skipped_too_small=91 rate=0.15 patches/sec ETA=33h 50m 52s
+[PROGRESS] step=80 seen=5120/22516 saved=5011 skipped_existing=0 skipped_bad=0 skipped_too_small=109 rate=0.14 patches/sec ETA=33h 50m 30s
+[PROGRESS] step=100 seen=6400/22516 saved=6277 skipped_existing=0 skipped_bad=0 skipped_too_small=123 rate=0.16 patches/sec ETA=27h 20m 26s
+[PROGRESS] step=120 seen=7680/22516 saved=7531 skipped_existing=0 skipped_bad=0 skipped_too_small=149 rate=0.17 patches/sec ETA=24h 12m 56s
+[PROGRESS] step=140 seen=8960/22516 saved=8793 skipped_existing=0 skipped_bad=0 skipped_too_small=167 rate=0.19 patches/sec ETA=19h 42m 57s
+[PROGRESS] step=160 seen=10240/22516 saved=10064 skipped_existing=0 skipped_bad=0 skipped_too_small=176 rate=0.21 patches/sec ETA=16h 14m 24s
+[PROGRESS] step=180 seen=11520/22516 saved=11313 skipped_existing=0 skipped_bad=0 skipped_too_small=207 rate=0.23 patches/sec ETA=13h 17m 14s
+[PROGRESS] step=200 seen=12800/22516 saved=12590 skipped_existing=0 skipped_bad=0 skipped_too_small=210 rate=0.25 patches/sec ETA=10h 45m 6s
+[PROGRESS] step=220 seen=14080/22516 saved=13854 skipped_existing=0 skipped_bad=0 skipped_too_small=226 rate=0.27 patches/sec ETA=8h 41m 38s
+[PROGRESS] step=240 seen=15360/22516 saved=15024 skipped_existing=0 skipped_bad=0 skipped_too_small=336 rate=0.22 patches/sec ETA=9h 1m 34s
+[PROGRESS] step=260 seen=16640/22516 saved=16198 skipped_existing=0 skipped_bad=0 skipped_too_small=442 rate=0.23 patches/sec ETA=7h 9m 32s
+[PROGRESS] step=280 seen=17920/22516 saved=17359 skipped_existing=0 skipped_bad=0 skipped_too_small=561 rate=0.24 patches/sec ETA=5h 15m 46s
+[PROGRESS] step=300 seen=19200/22516 saved=18618 skipped_existing=0 skipped_bad=0 skipped_too_small=582 rate=0.26 patches/sec ETA=3h 36m 7s
+[PROGRESS] step=320 seen=20480/22516 saved=19877 skipped_existing=0 skipped_bad=0 skipped_too_small=603 rate=0.26 patches/sec ETA=2h 8m 25s
+[PROGRESS] step=340 seen=21760/22516 saved=21157 skipped_existing=0 skipped_bad=0 skipped_too_small=603 rate=0.24 patches/sec ETA=53m 7s
+[PROGRESS] step=352 seen=22516/22516 saved=21910 skipped_existing=0 skipped_bad=0 skipped_too_small=606 rate=0.24 patches/sec ETA=0s
+[DONE]
+[SUMMARY] total_png=22516
+[SUMMARY] saved=21910
+[SUMMARY] skipped_existing=0
+[SUMMARY] skipped_bad=0
+[SUMMARY] skipped_too_small=606
+[SUMMARY] embeddings_dir=/projects/e32998/patch_embeddings
+[SUMMARY] total_time=25h 42m 21s
+Note: saved tensors are length 1536.
+Note: this version is typically slower than the resized batched version because
+      variable-size patches are forwarded one at a time instead of as a stacked batch.

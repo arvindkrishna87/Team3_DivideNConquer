@@ -1,0 +1,160 @@
+httpx2.HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/MahmoodLab/UNI2-h/resolve/main/config.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 379, in <module>
+    main()
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 270, in main
+    features = load_uni2(pretrained=not args.uni2_untrained, native_size=args.uni2_native_size)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 214, in load_uni2
+    return timm.create_model(name, pretrained=pretrained, **timm_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_factory.py", line 151, in create_model
+    pretrained_cfg, model_name, model_args = load_model_config_from_hf(
+httpx2.HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/MahmoodLab/UNI2-h/resolve/main/config.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_hub.py", line 196, in load_model_config_from_hf
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 379, in <module>
+    main()
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 270, in main
+    features = load_uni2(pretrained=not args.uni2_untrained, native_size=args.uni2_native_size)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 214, in load_uni2
+    return timm.create_model(name, pretrained=pretrained, **timm_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_factory.py", line 151, in create_model
+httpx2.HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/MahmoodLab/UNI2-h/resolve/main/config.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401    pretrained_cfg, model_name, model_args = load_model_config_from_hf(
+httpx2.HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/MahmoodLab/UNI2-h/resolve/main/config.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_hub.py", line 196, in load_model_config_from_hf
+
+
+
+The above exception was the direct cause of the following exception:
+
+The above exception was the direct cause of the following exception:
+
+    cfg_path = download_from_hf(model_id, "config.json", cache_dir=cache_dir)
+
+    cfg_path = download_from_hf(model_id, "config.json", cache_dir=cache_dir)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_hub.py", line 150, in download_from_hf
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_hub.py", line 150, in download_from_hf
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 379, in <module>
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 379, in <module>
+    return hf_hub_download(
+    return hf_hub_download(
+    main()
+    main()
+           ^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 270, in main
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 270, in main
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    features = load_uni2(pretrained=not args.uni2_untrained, native_size=args.uni2_native_size)
+    features = load_uni2(pretrained=not args.uni2_untrained, native_size=args.uni2_native_size)
+    return fn(*args, **kwargs)
+    return fn(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 214, in load_uni2
+  File "/gpfs/projects/e32998/STAT390_Fall2026/Team6_InstructionalTeam/Code/Presentation4_base_code/precompute_pooled_features.py", line 214, in load_uni2
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 276, in _inner
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 276, in _inner
+    return timm.create_model(name, pretrained=pretrained, **timm_kwargs)
+    return timm.create_model(name, pretrained=pretrained, **timm_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_factory.py", line 151, in create_model
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_factory.py", line 151, in create_model
+    pretrained_cfg, model_name, model_args = load_model_config_from_hf(
+    pretrained_cfg, model_name, model_args = load_model_config_from_hf(
+    return fn(*args, **kwargs)
+    return fn(*args, **kwargs)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_hub.py", line 196, in load_model_config_from_hf
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^
+    cfg_path = download_from_hf(model_id, "config.json", cache_dir=cache_dir)
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_hub.py", line 196, in load_model_config_from_hf
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1047, in hf_hub_download
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1047, in hf_hub_download
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    cfg_path = download_from_hf(model_id, "config.json", cache_dir=cache_dir)
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_hub.py", line 150, in download_from_hf
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    return hf_hub_download(
+  File "/projects/e32998/env/lib/python3.12/site-packages/timm/models/_hub.py", line 150, in download_from_hf
+           ^^^^^^^^^^^^^^^^
+    return hf_hub_download(
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+           ^^^^^^^^^^^^^^^^
+    return fn(*args, **kwargs)
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+           ^^^^^^^^^^^^^^^^^^^
+    return fn(*args, **kwargs)
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 276, in _inner
+    return _hf_hub_download_to_cache_dir(
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1194, in _hf_hub_download_to_cache_dir
+           ^^^^^^^^^^^^^^^^^^^
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 276, in _inner
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1194, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1047, in hf_hub_download
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1954, in _raise_on_head_call_error
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+    return fn(*args, **kwargs)
+    return _hf_hub_download_to_cache_dir(
+    raise head_call_error
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1954, in _raise_on_head_call_error
+           ^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1194, in _hf_hub_download_to_cache_dir
+huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-6b0bb003-3d616ae2137b360d60e86bf9;6568c8ac-ce3d-4869-b163-265a7c47b0ab)
+
+Cannot access gated repo for url https://huggingface.co/MahmoodLab/UNI2-h/resolve/main/config.json.
+Access to model MahmoodLab/UNI2-h is restricted. You must have access to it and be authenticated to access it. Please log in.    raise head_call_error
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1047, in hf_hub_download
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+
+huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-6b0bb003-57bff5b00194647d40bcb437;9ac31d1d-ce33-4951-8476-2eb8398627b9)
+
+Cannot access gated repo for url https://huggingface.co/MahmoodLab/UNI2-h/resolve/main/config.json.
+Access to model MahmoodLab/UNI2-h is restricted. You must have access to it and be authenticated to access it. Please log in.    return _hf_hub_download_to_cache_dir(
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1954, in _raise_on_head_call_error
+
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    raise head_call_error
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1194, in _hf_hub_download_to_cache_dir
+huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-6b0bb003-1bdc84e92501a2354c823153;6a3cee67-47ce-40d1-aeb6-d626c2d942f0)
+
+Cannot access gated repo for url https://huggingface.co/MahmoodLab/UNI2-h/resolve/main/config.json.
+Access to model MahmoodLab/UNI2-h is restricted. You must have access to it and be authenticated to access it. Please log in.    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+
+  File "/projects/e32998/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1954, in _raise_on_head_call_error
+    raise head_call_error
+huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-6b0bb003-2dfcbf262e7001c5000991a8;8d6edeae-ded8-4d69-9aa4-6ba9aef9acbb)
+
+Cannot access gated repo for url https://huggingface.co/MahmoodLab/UNI2-h/resolve/main/config.json.
+Access to model MahmoodLab/UNI2-h is restricted. You must have access to it and be authenticated to access it. Please log in.
