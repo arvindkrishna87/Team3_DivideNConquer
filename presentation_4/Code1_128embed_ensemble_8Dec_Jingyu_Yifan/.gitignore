@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pth
+*.tar
+*.out
+*.err
+*.db
+
+pres4_embeddings/
+checking_new_patches/pres4_new_patches/
+checking_embeddings/
+nested_cv_runs_*/*.npz
+nested_cv_runs_*/**/*.npz
+nested_cv_runs_*/**/.ipynb_checkpoints/

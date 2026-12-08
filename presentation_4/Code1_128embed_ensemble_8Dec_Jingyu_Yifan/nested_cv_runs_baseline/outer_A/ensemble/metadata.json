@@ -1,0 +1,96 @@
+{
+  "outer_test_fold": "A",
+  "embed_dim": 512,
+  "widened": 1,
+  "base_seed": 1042,
+  "hparams": {
+    "learning_rate": 0.0007107398677618925,
+    "weight_decay": 0.22660944917148937,
+    "classifier_dropout": 0.48733600378036496,
+    "entropy_lambda": 0.04228296075172131,
+    "projector_dropout": 0.12711967527866364
+  },
+  "selected_epochs": 12,
+  "refit_lr_schedule": [
+    0.0007107398677618925,
+    0.0007107398677618925,
+    0.0007107398677618925,
+    0.0007107398677618925,
+    0.0007107398677618925,
+    0.0007107398677618925,
+    0.0007107398677618925,
+    0.0007107398677618925,
+    0.0007107398677618925,
+    0.0007107398677618925,
+    0.0007107398677618925,
+    0.0007107398677618925
+  ],
+  "members": [
+    {
+      "member": 0,
+      "seed": 1042,
+      "val_group": "B",
+      "train_groups": [
+        "C",
+        "D",
+        "E"
+      ],
+      "class_weights": {
+        "benign": 1.4047619047619047,
+        "high_grade": 0.7763157894736842,
+        "n_benign": 21,
+        "n_high": 38
+      }
+    },
+    {
+      "member": 1,
+      "seed": 1043,
+      "val_group": "C",
+      "train_groups": [
+        "B",
+        "D",
+        "E"
+      ],
+      "class_weights": {
+        "benign": 1.4047619047619047,
+        "high_grade": 0.7763157894736842,
+        "n_benign": 21,
+        "n_high": 38
+      }
+    },
+    {
+      "member": 2,
+      "seed": 1044,
+      "val_group": "D",
+      "train_groups": [
+        "B",
+        "C",
+        "E"
+      ],
+      "class_weights": {
+        "benign": 1.4285714285714286,
+        "high_grade": 0.7692307692307693,
+        "n_benign": 21,
+        "n_high": 39
+      }
+    },
+    {
+      "member": 3,
+      "seed": 1045,
+      "val_group": "E",
+      "train_groups": [
+        "B",
+        "C",
+        "D"
+      ],
+      "class_weights": {
+        "benign": 1.4047619047619047,
+        "high_grade": 0.7763157894736842,
+        "n_benign": 21,
+        "n_high": 38
+      }
+    }
+  ],
+  "replay_mean_val_at_selected": 0.1408653255348914,
+  "stored_mean_val_at_selected": 0.1408653255348914
+}
